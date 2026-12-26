@@ -51,4 +51,4 @@ namespace CurrencyConverter.Models
         public decimal? Minimum { get { return Points.Count == 0 ? (decimal?)null : Points.Min(p => p.Rate); } }
         public decimal? Maximum { get { return Points.Count == 0 ? (decimal?)null : Points.Max(p => p.Rate); } }
     }
-          }
+}
